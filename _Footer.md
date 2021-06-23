@@ -1,1 +1,0 @@
-[sample.xsd](files/sample.xsd)
