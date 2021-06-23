@@ -1,1 +1,0 @@
-[sample.xsd]("sample.xsd")
