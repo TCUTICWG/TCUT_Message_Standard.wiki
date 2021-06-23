@@ -1,1 +1,1 @@
-[link text](files/sample.xsd)
+[sample.xsd](files/sample.xsd)
