@@ -1,1 +1,1 @@
-[link text](files/path/to/file "sample.xsd")
+[sample.xsd]("sample.xsd")
