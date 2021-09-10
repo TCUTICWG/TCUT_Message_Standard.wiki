@@ -1,3 +1,0 @@
-TCUT Message Standard wiki!
-
-
