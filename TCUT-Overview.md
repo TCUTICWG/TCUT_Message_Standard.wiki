@@ -11,4 +11,5 @@ TCUT is a message format that is designed to support the following types of data
     * 	generic requests such as Register and Unregister
     * 	camera requests such as Slew, Focus and Zoom
     * 	triggering requests such as Deploy, Energize and Fire
+
 Any device manufacturer that wishes to consume and or supply TCUT messages to send to a C2 system, must write software that builds proper TCUT messages, sends the messages, receives command messages, and properly parses the command values and acts accordingly. The eXtensible Markup Language (XML) is the language used when creating TCUT messages and its use supports the validation of messages via a schema definition.
