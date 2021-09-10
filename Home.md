@@ -1,3 +1,3 @@
-Welcome to the TCUT_test wiki!
+TCUT Message Standard wiki!
 
-this is sample text
+
